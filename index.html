@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>⌨ Typing Speed Test</h1>
+
+  <div class="controls">
+    <select id="difficultySelect">
+      <option value="easy">Easy </option>
+      <option value="medium">Medium </option>
+      <option value="hard">Hard </option>
+    </select>
+
+    <button id="startBtn">Start Test</button>
+    <button id="submitBtn">Submit Test</button>
+  </div>
+
+  <div id="timer">Time Left: 00:00</div>
+
+  <div id="paragraph" class="paragraph">
+    Click "Start Test" to load paragraphs...
+  </div>
+
+  <textarea id="input" placeholder="Start typing here..." disabled></textarea>
+
+  <div id="results" class="results hidden">
+    <h2>Test Results</h2>
+    <p>⏱ Time: <span id="resTime"></span></p>
+    <p>⚡ WPM: <span id="resWpm"></span></p>
+    <p>🎯 Accuracy: <span id="resAccuracy"></span>%</p>
+    <p>🔠 Characters Typed: <span id="resChars"></span></p>
+    <p>❌ Errors: <span id="resErrors"></span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
